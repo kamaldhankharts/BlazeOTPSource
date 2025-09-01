@@ -141,7 +141,7 @@ project/
 
 🧩 Misalin Output a Telegram
 
-🔔 NEW OTP DETECTED 🆕
+✨°°🇷 🇩 🇯  OTᑭ ᗩᒪEᖇT°°‼️ 
 
 ⏰ Time: 2025-08-28 12:34:56
 🌍 Country: 🇳🇬 Nigeria
@@ -152,7 +152,7 @@ project/
 📩 Full Message:
 <#> Your WhatsApp code: 572291
 
-Powered by 0xTeam
+Powered by 乃ㄥ卂乙乇
 
 
 ---
@@ -165,4 +165,4 @@ Ba a yarda a yi amfani da shi don yin amfani mara kyau, karya dokokin sirri ko a
 
 ---
 
-👨‍💻 Developer: Bashir Aꪝ 0x┋TEAM ✇ Owner
+👨‍💻 Developer: 乃ㄥ卂乙乇┋TEAM ✇ Owner
