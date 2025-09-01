@@ -159,8 +159,8 @@ Powered by 乃ㄥ卂乙乇
 
 ⚠️ Disclaimer
 
-Wannan project ɗin an rubuta shi don ilimi da test ɗin software kawai.
-Ba a yarda a yi amfani da shi don yin amfani mara kyau, karya dokokin sirri ko amfani da bayanan wasu ba tare da izini ba.
+This project is written for educational and software testing purposes only.
+It is not allowed to use it for malicious purposes, violate privacy laws, or use other people's information without permission.
 
 
 ---
